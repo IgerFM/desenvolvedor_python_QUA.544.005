@@ -2,25 +2,18 @@
 from flask import Flask, render_template, request, send_file
 import easyocr
 from translate import Translator
-import webview
+
 #NOTE - Usamos o comando pip install Flask
 #NOTE - usamos o comando pip install easyocr
 #NOTE - usamos o comando pip install Translate
 #NOTE - Usamos o comando pip install pyinstaller
 #NOTE - Usamos o comando pip install pywebview
-import os
-import sys
+
 import io
 #!SECTION
 
-#SECTION - Indexador
-if getattr (sys, 'frozen', False):
-    template_folder = os.path.join(sys._MEIPASS,'templates')
-    static_folder = os.path.join(sys._MEIPASS,'static')
-    app = Flask(__name__, template_folder=template_folder, static_folder=static_folder)
-
-else:
-    app = Flask(__name__)#!SECTION
+#SECTION - Indentador
+app = Flask(__name__)#!SECTION
 
 #SECTION - Rota Index
 @app.route('/')
@@ -66,9 +59,4 @@ def exportar():
 
 #SECTION - Runner
 if __name__ == '__main__':
-    window = webview.create_window(
-        title="Tradutor OCR",
-        url=app,
-        width=1080,
-        height=920,
-    )#!SECTION
+    app.run(debug=True)#!SECTION

@@ -34,7 +34,15 @@ Remove-Item ".git" -Force -Recurse (remove no windows e powershell)
 git commit -m "mensagem" (Salva alterações [parece salver como office])
 git remote add origin (adiciona repositorio remoto - vulgo: github)
 git push -u origin main (envia repositório remoto - vulgo: git hub)
+git reset HEAD~1 (Desfaz apenas o git commit)
 
+"""
+
+"""
+#NOTE -------------gitignore-------------
+
+Pastas: nome_pasta/
+arquivos de uma extensão expecifica: *.nome_extensão
 
 """
 
