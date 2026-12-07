@@ -1,4 +1,4 @@
-#dicionaripo
+#dicionario
 usuario = {
     'nome': "Fulano de Tal",
     'idade': 18,

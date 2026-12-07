@@ -89,3 +89,33 @@
 #NOTE - o "https://pythoninstitute.org/" tem um certificado de extrema confiabilidade
 
 #NOTE - Teserract é uma otima biblioteca de OCR
+
+#SECTION - 26/12/07
+
+#NOTE - O Django não roda desktop pois não funciona com pywebview
+
+#NOTE - Usar o Flask para projetos desktop pode ser considerado uma "gambiarra"
+
+#NOTE - Um otimo substituto prara o flask no quesito de projeto desktop, é o Flat
+
+#NOTE - O "flask" no quesito de projetos desktop que vem padrão do python, é a tkinter
+
+#ANCHOR - Ele tem alguns comandos, como o "Tk" para criar uma janela, o "Entry" cria uma caixa de texto e a "button" como o nome diz, cria um botão
+
+#NOTE - Doc string é o nome dos comentarios que ficam entre:
+
+#ANCHOR - """ Isto """
+
+#NOTE - ou seja, é um comentario de varias linhas
+
+#NOTE - Para desabilitar as pedidos de accesso administrativo para o python, devemos 'deixar' a pasta do programa com acesso admninistrativo na variavel do ambiente do sistema
+
+#NOTE - È o equivalente ao uso administrativo do linux | Faz a IDE interpretar o python
+
+#ANCHOR - chmod -x
+
+#ANCHOR - @/usr/nin/env python
+
+#NOTE - @!/usr/bin/env python3 (instala um python expecifico no linux)
+
+#NOTE - Quando chamamos uma variavel como "None", é para evitar um possivel conflito com um valor que talvez existisse antes
