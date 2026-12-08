@@ -112,10 +112,14 @@
 
 #NOTE - È o equivalente ao uso administrativo do linux | Faz a IDE interpretar o python
 
-#ANCHOR - chmod -x
+#ANCHOR - chmod + x (Configura a permissão do python no linux)
 
 #ANCHOR - @/usr/nin/env python
 
 #NOTE - @!/usr/bin/env python3 (instala um python expecifico no linux)
 
 #NOTE - Quando chamamos uma variavel como "None", é para evitar um possivel conflito com um valor que talvez existisse antes
+
+#SECTION - 26/12/07
+
+#NOTE - Pesquisar sobre execução direta e depuração interativa
