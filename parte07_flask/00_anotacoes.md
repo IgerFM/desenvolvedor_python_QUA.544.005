@@ -123,3 +123,7 @@
 #SECTION - 26/12/07
 
 #NOTE - Pesquisar sobre execução direta e depuração interativa
+
+#SECTION - 26/12/09
+
+#NOTE - Caso o python não reconheça o "python.exe" da .venv, devemos apagar a .venv e recriar ela
